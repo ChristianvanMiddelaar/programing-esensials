@@ -2,10 +2,11 @@ int x = 0;
 int y = 0;
 int mx = 500;
 int my = 500;
-int S = 10;
+int S = 50;
 
 void setup() {
   size(500, 500);
+  fill(random(256),random(256), random(256));
 }
 void draw() {
   noStroke();
@@ -23,6 +24,8 @@ void draw() {
   circle(mx, 250, S);
   circle(250, my, S);
   circle(mx, my, S);
+  circle(mx, y, S);
+  circle(x, my, S);
   if(x > 500){
     x -= 505;
   }
